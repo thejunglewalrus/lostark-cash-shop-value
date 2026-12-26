@@ -1,0 +1,1 @@
+import{c as d,a as s,s as n,f as v}from"./Ct97srXp.js";import{aa as c,V as l,aM as p,b3 as _}from"./B-FM50PO.js";import{i as x}from"./6ostIrWk.js";var h=v('<div class="muted" style="font-size: 11px;"> </div>');function w(o,e){var r=d(),i=c(r);{var f=a=>{var t=h(),m=l(t,!0);p(t),_(()=>n(m,e.words)),s(a,t)};x(i,a=>{e.words&&a(f)})}s(o,r)}export{w as T};
